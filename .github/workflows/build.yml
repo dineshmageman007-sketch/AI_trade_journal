@@ -1,0 +1,63 @@
+name: Build
+# ONE push builds both: the Windows installer (.msi) and the Android app (.apk).
+# Tags like v1.0.0 also publish both files as a GitHub Release.
+on:
+  push:
+    branches: [main, master]
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  windows-msi:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: "src-tauri -> target"
+      - name: Cache Tauri CLI (saves ~5 min per run)
+        id: tcli
+        uses: actions/cache@v4
+        with:
+          path: ~/.cargo/bin/cargo-tauri.exe
+          key: tauri-cli-2-${{ runner.os }}
+      - name: Install Tauri CLI
+        if: steps.tcli.outputs.cache-hit != 'true'
+        run: cargo install tauri-cli --version "^2" --locked
+      - name: Generate icons from app-icon.png
+        run: cargo tauri icon src-tauri/app-icon.png
+      - name: Build MSI
+        run: cargo tauri build --bundles msi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AITradeJournal-msi
+          path: src-tauri/target/release/bundle/msi/*.msi
+  android-apk:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: android
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: gradle/actions/setup-gradle@v4
+      - run: chmod +x gradlew && ./gradlew assembleDebug --no-daemon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AITradeJournal-apk
+          path: android/app/build/outputs/apk/debug/*.apk
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [windows-msi, android-apk]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: dist }
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/**/*.msi
+            dist/**/*.apk

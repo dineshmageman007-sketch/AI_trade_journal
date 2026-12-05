@@ -1,0 +1,313 @@
+{
+ "journal": {
+  "act": "i1",
+  "list": [
+   {
+    "id": "i1",
+    "name": "CoinDCX futures",
+    "trades": [
+     {
+      "date": "2026-11-27",
+      "dur": "",
+      "mkt": "Commodities",
+      "type": "Long",
+      "exit": "Maker",
+      "cap": "650",
+      "lev": "5",
+      "open": "43.6",
+      "close": "43.37",
+      "fund": "0",
+      "reason": "",
+      "conf": "",
+      "ratio": "",
+      "charts": [
+       "Real_2026-11-27_Long_Commodities_5x_open43.6.png"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "examples": [
+  {
+   "date": "2026-06-07",
+   "dur": "37 mins",
+   "type": "Short",
+   "exit": "Taker",
+   "cap": 146.08,
+   "lev": 20,
+   "open": 65.1,
+   "close": 65.07,
+   "fund": -1.13,
+   "reason": "AI",
+   "emo": "Curious",
+   "plan": "No",
+   "setup": "1 setup",
+   "notes": "wanted to break even"
+  },
+  {
+   "date": "2026-06-10",
+   "dur": "",
+   "type": "Short",
+   "exit": "Taker",
+   "cap": 292.168,
+   "lev": 5,
+   "open": 65.1,
+   "close": 65.71,
+   "fund": 0,
+   "reason": "AI",
+   "emo": "uncertain",
+   "plan": "Yes",
+   "setup": "2 setup",
+   "notes": ""
+  },
+  {
+   "date": "2026-06-10",
+   "dur": "",
+   "type": "Short",
+   "exit": "Maker",
+   "cap": 367.15,
+   "lev": 2,
+   "open": 65.4,
+   "close": 64.2,
+   "fund": 0,
+   "reason": "AI",
+   "emo": "",
+   "plan": "Yes",
+   "setup": "3 setup",
+   "notes": ""
+  },
+  {
+   "date": "2026-06-11",
+   "dur": "",
+   "type": "Long",
+   "exit": "Taker",
+   "cap": 489.71,
+   "lev": 3,
+   "open": 65.4,
+   "close": 64.94,
+   "fund": 0,
+   "reason": "AI",
+   "emo": "",
+   "plan": "yes",
+   "setup": "4 setup",
+   "notes": ""
+  },
+  {
+   "date": "2026-06-12",
+   "dur": "",
+   "type": "Short",
+   "exit": "Taker",
+   "cap": 274.78,
+   "lev": 3,
+   "open": 67.35,
+   "close": 67.69,
+   "fund": 0,
+   "reason": "AI",
+   "emo": "skeptic on AI, I predicted that the pullback was not strong enough to call it rejection",
+   "plan": "Yes",
+   "setup": "5 setup",
+   "notes": ""
+  }
+ ],
+ "compound": {
+  "init": 0,
+  "trades": []
+ },
+ "strategic": {
+  "init": 0,
+  "trades": []
+ },
+ "auto": {
+  "init": 10000,
+  "trades": [],
+  "pd": 1,
+  "dep": 0,
+  "wd": 0,
+  "wr": 55,
+  "ratio": 1.5,
+  "lev": 5,
+  "move": 0.8,
+  "type": "Long",
+  "exit": "Taker",
+  "split": false,
+  "n": 365
+ },
+ "ui": {
+  "sec": "paper",
+  "mode": "paper",
+  "fL": "",
+  "fLv": "100",
+  "fR": "",
+  "fT": "",
+  "bdim": "type",
+  "cC": false,
+  "cJ": false,
+  "salv": "day"
+ },
+ "jspan": 20,
+ "split": {
+  "save": 50,
+  "lshare": 50
+ },
+ "paper": {
+  "act": "i1",
+  "list": [
+   {
+    "id": "i1",
+    "name": "CoinDCX futures",
+    "trades": [
+     {
+      "date": "2026-11-24",
+      "dur": "",
+      "mkt": "Coins",
+      "type": "Short",
+      "exit": "Maker",
+      "cap": "4200",
+      "lev": "5",
+      "open": "60211.4",
+      "close": "59534.8",
+      "fund": "0",
+      "reason": "",
+      "conf": "48",
+      "ratio": "1.5",
+      "charts": [
+       "Paper_2026-11-24_Short_Coins_5x_open60211.4.png"
+      ]
+     },
+     {
+      "date": "2026-11-25",
+      "dur": "",
+      "mkt": "Coins",
+      "type": "Short",
+      "exit": "Maker",
+      "cap": "4463.53",
+      "lev": "5",
+      "open": "59189.2",
+      "close": "58741.2",
+      "fund": "0",
+      "reason": "",
+      "conf": "46",
+      "ratio": "1.49",
+      "charts": [
+       "Paper_2026-11-25_Short_Coins_5x_open59189.2.png"
+      ]
+     },
+     {
+      "date": "2026-11-26",
+      "dur": "",
+      "mkt": "Coins",
+      "type": "Long",
+      "exit": "Taker",
+      "cap": "4584.55",
+      "lev": "5",
+      "open": "1699",
+      "close": "1686.35",
+      "fund": "0",
+      "reason": "against trend",
+      "conf": "58",
+      "ratio": "1.58",
+      "charts": [
+       "Paper_2026-11-26_Long_Coins_5x_open1699.png"
+      ]
+     },
+     {
+      "date": "2026-11-27",
+      "dur": "",
+      "mkt": "Commodities",
+      "type": "Long",
+      "exit": "Maker",
+      "cap": "4395.04",
+      "lev": "5",
+      "open": "41.64",
+      "close": "42.12",
+      "fund": "0",
+      "reason": "against trend",
+      "conf": "52",
+      "ratio": "1.5",
+      "charts": [
+       "Paper_2026-11-27_Long_Coins_5x_open41.64.png"
+      ]
+     },
+     {
+      "date": "2026-11-27",
+      "dur": "",
+      "mkt": "Commodities",
+      "type": "Long",
+      "exit": "Taker",
+      "cap": "4643.14",
+      "lev": "5",
+      "open": "43.6",
+      "close": "43.37",
+      "fund": "0",
+      "reason": "against trend",
+      "conf": "45",
+      "ratio": "1.52",
+      "charts": [
+       "Paper_2026-11-27_Long_Commodities_5x_open43.6.png"
+      ]
+     },
+     {
+      "date": "2026-11-28",
+      "dur": "",
+      "mkt": "Coins",
+      "type": "Short",
+      "exit": "Maker",
+      "cap": "4515.21",
+      "lev": "5",
+      "open": "59545",
+      "close": "59070",
+      "fund": "0",
+      "reason": "",
+      "conf": "59",
+      "ratio": "1.51",
+      "charts": [
+       "Paper_2026-11-28_Short_Coins_5x_open59545.png"
+      ]
+     },
+     {
+      "date": "2026-11-30",
+      "dur": "",
+      "mkt": "Coins",
+      "type": "Short",
+      "exit": "Maker",
+      "cap": "4684.69",
+      "lev": "5",
+      "open": "60160",
+      "close": "59630",
+      "fund": "0",
+      "reason": "",
+      "conf": "60",
+      "ratio": "1.51",
+      "charts": [
+       "Paper_2026-11-30_Short_Coins_5x_open60160.png"
+      ]
+     },
+     {
+      "date": "2026-11-30",
+      "dur": "",
+      "mkt": "Commodities",
+      "type": "Long",
+      "exit": "Taker",
+      "cap": "4880",
+      "lev": "5",
+      "open": "43.95",
+      "close": "43.72",
+      "fund": "0",
+      "reason": "against trend",
+      "conf": "48",
+      "ratio": "1.52",
+      "charts": [
+       "Paper_2026-11-30_Long_Commodities_5x_open43.95.png"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "imx5rsbcfad0",
+    "name": "CoinDCX futures (backtesting old charts)",
+    "trades": []
+   }
+  ]
+ }
+}
